@@ -1,0 +1,11 @@
+numpy<2
+pandas
+matplotlib
+scipy
+astropy
+pysynphot
+setuptools<81
+
+# Optional for SSP modelling:
+# SPISEA itself is used from the local SPISEA/ checkout via PYTHONPATH.
+# Full SPISEA modelling also requires PYSYN_CDBS and SPISEA_MODELS data.

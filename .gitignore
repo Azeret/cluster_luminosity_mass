@@ -1,0 +1,9 @@
+.venv/
+models/
+SPISEA/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+outputs/.matplotlib/
+outputs/spisea_isochrones/
